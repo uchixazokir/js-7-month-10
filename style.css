@@ -1,0 +1,27 @@
+body{
+    background-color: blue;
+}
+
+.box{
+    
+   margin-top: 100px;
+   margin-left: 300px;
+}
+
+button{
+    background-color: chartreuse;
+    height: 55px;
+    width: 100px;
+}
+input{
+    height: 30px;
+    width: 200px;
+}
+h1{
+    color: white;
+}
+
+h2{
+    color: white;
+    margin-left: 120px;
+}
